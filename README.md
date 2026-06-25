@@ -4,19 +4,14 @@ Software developer focused on C++, web fundamentals, Git/GitHub workflows, and p
 
 I like building small, useful projects that turn classwork, experiments, and self-directed practice into readable code and working tools.
 
-## Featured Work
+## Featured Projects
 
-- **CIS 25 Coursework** - C++ assignments, debugging practice, midterm work, and final project prep.
-- **Student Grade Tracker** - C++ project focused on data handling, user input, and clean console workflows.
-- **GitHub Portfolio Setup** - Organized repositories, profile README, project descriptions, and public-facing documentation.
-
-## Projects I'm Building
-
-- **Personal Portfolio Website** - A simple site for projects, resume links, and contact info.
-- **Job Application Tracker** - A lightweight tracker for roles, applications, follow-ups, and interview notes.
-- **Budget / Expense Tracker** - A practical app for categories, totals, and monthly summaries.
-- **Task Manager** - CRUD practice with a clean interface and persistent data.
-- **C++ Practice Library** - Small programs for arrays, loops, functions, files, classes, and debugging.
+- **[Portfolio Website](https://github.com/philipneo/portfolio-website)** - Personal website for projects, skills, and contact information.
+- **[Job Application Tracker](https://github.com/philipneo/job-application-tracker)** - Browser app for tracking roles, statuses, follow-ups, and notes.
+- **[Budget Tracker](https://github.com/philipneo/budget-tracker)** - Expense tracker with balance, income, expense, and category summaries.
+- **[Task Manager](https://github.com/philipneo/task-manager)** - Productivity app with priorities, due dates, completion states, and filters.
+- **[C++ Practice Library](https://github.com/philipneo/cpp-practice-library)** - Practice programs covering fundamentals, files, vectors, and debugging.
+- **[CIS 25 Coursework](https://github.com/philipneo/CIS-25-Week1)** - C++ assignments, debugging practice, midterm work, and final project prep.
 
 ## Skills
 
